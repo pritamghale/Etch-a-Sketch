@@ -45,9 +45,11 @@ function gridSizeAllocator() {
         clearscreen()
         canvas(gridSize)
     })
-    gridValue.addEventListener('click', () => {
+    gridValue.addEventListener('click', (e) => {
         clearscreen()
+        gridSize = Number(document.querySelector("#gridsizevalue").value)
         canvas(gridSize)
+            //e.preventDefault()
     })
 }
 
